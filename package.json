@@ -1,0 +1,20 @@
+{
+  "name": "react-formik-reactstrap-fields",
+  "version": "1.0.0",
+  "description": "Reusable Formik + Reactstrap field components",
+  "main": "src/index.js",
+  "keywords": [
+    "formik",
+    "reactstrap",
+    "forms",
+    "react",
+    "components"
+  ],
+  "author": "Jeric Realubit",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=17",
+    "formik": ">=2",
+    "reactstrap": ">=9"
+  }
+}

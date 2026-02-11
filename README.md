@@ -11,4 +11,38 @@ This package removes repetitive boilerplate from Reactstrap forms by providing d
 - Layout using Reactstrap <Col>
 
 ## Installation
-# react-formik-reactstrap-fields
+
+or
+
+## Components
+
+- TextField
+- SelectField
+- MultiSelectField
+- TextAreaField
+- FileField
+
+## Usage Example
+
+```jsx
+import {
+  TextField,
+  SelectField,
+  MultiSelectField,
+  TextAreaField,
+  FileField,
+} from "react-formik-reactstrap-fields";
+
+<Row>
+  <TextField formik={formik} name="sku" label="SKU" />
+  <SelectField formik={formik} name="brand" label="Brand" options={brandList} />
+  <MultiSelectField
+    formik={formik}
+    name="outlets"
+    label="Outlets"
+    options={outletList}
+  />
+  <FileField formik={formik} name="thumbnail" label="Thumbnail" />
+  <TextAreaField formik={formik} name="description" label="Description" />
+</Row>;
+```
