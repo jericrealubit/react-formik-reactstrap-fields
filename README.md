@@ -12,7 +12,13 @@ This package removes repetitive boilerplate from Reactstrap forms by providing d
 
 ## Installation
 
+```
+npm install react-formik-reactstrap-fields
+
 or
+
+yarn add react-formik-reactstrap-fields
+```
 
 ## Components
 
